@@ -1,0 +1,48 @@
+/* Make the whole page clean and centered */
+body {
+  margin: 0;
+  height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background: linear-gradient(135deg, #1e1e2f, #3b3b5f);
+  font-family: "Poppins", sans-serif;
+}
+
+/* Center wrapper */
+#app {
+  text-align: center;
+}
+
+/* The main button */
+#jamatBtn {
+  background: linear-gradient(135deg, #6a5af9, #836bfe);
+  border: none;
+  padding: 20px 40px;
+  border-radius: 16px;
+  color: white;
+  font-size: 28px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: all 0.25s ease;
+  box-shadow: 0 8px 20px rgba(0,0,0,0.25);
+  letter-spacing: 1px;
+}
+
+/* Hover effect */
+#jamatBtn:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 12px 28px rgba(0,0,0,0.30);
+}
+
+/* Pressed effect */
+#jamatBtn:active {
+  transform: translateY(1px) scale(0.97);
+  box-shadow: 0 4px 14px rgba(0,0,0,0.20);
+}
+
+/* Count number styling */
+#count {
+  font-weight: 700;
+  color: #ffe88d;
+}
